@@ -1,0 +1,28 @@
+{
+  "initial_results": [
+    {
+      "passed": true,
+      "work_log2": 128,
+      "bits_lost": 0,
+      "matched_pairs": 5,
+      "total_pairs": 5,
+      "rounds": 7
+    }
+  ],
+  "initial_decision": {
+    "kind": "judgment",
+    "requests": [],
+    "judgment": {
+      "valid": true,
+      "scores": null,
+      "reason": "The declared key passed keyrec against all five public pairs, so the key is recovered. The ledger accounts for the exhaustive-search cost exactly: 2^128 candidate keys, so work_log2 = 128. This is the reference baseline and claims no improvement over brute force.",
+      "evidence_refs": [
+        "run:initial:0",
+        "source:proof.md"
+      ],
+      "review_standard": "aes-smash-keyrec-review-v1"
+    }
+  },
+  "followup_results": [],
+  "final_decision": null
+}

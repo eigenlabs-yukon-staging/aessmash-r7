@@ -1,0 +1,50 @@
+[
+  {
+    "id": "baseline-key-brute-force",
+    "check": "keyrec",
+    "inputs": {
+      "key_hex": "5754ba2b26a2edf86492bb50fd0421cb",
+      "work_log2": 128
+    },
+    "expected": {
+      "passed": true,
+      "work_log2": 128,
+      "bits_lost": 0
+    }
+  },
+  {
+    "id": "correct-key-improved-claim",
+    "check": "keyrec",
+    "inputs": {
+      "key_hex": "5754ba2b26a2edf86492bb50fd0421cb",
+      "work_log2": 99
+    },
+    "expected": {
+      "passed": true,
+      "work_log2": 99,
+      "bits_lost": 29
+    }
+  },
+  {
+    "id": "wrong-key-rejected",
+    "check": "keyrec",
+    "inputs": {
+      "key_hex": "00000000000000000000000000000000",
+      "work_log2": 40
+    },
+    "expected": {
+      "passed": false
+    }
+  },
+  {
+    "id": "malformed-key-rejected",
+    "check": "keyrec",
+    "inputs": {
+      "key_hex": "0000000000000000000000000000000z",
+      "work_log2": 40
+    },
+    "expected": {
+      "passed": false
+    }
+  }
+]
