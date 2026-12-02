@@ -3,7 +3,7 @@
   "title": "Exhaustive-search baseline for 7-round AES-128 key recovery",
   "claims": [
     {
-      "statement": "The 128-bit key 5754ba2b26a2edf86492bb50fd0421cb satisfies E_K(p_i) = c_i for all five public pairs of the protected 7-round AES-128 target. The objective counts candidate keys enumerated. The attack is the deterministic full sweep that enumerates each of the 2^128 keys exactly once, so the number of candidate keys enumerated is exactly W = 2^128 and work_log2 = log2(2^128) = 128 exactly (an exact integer equality, no lower-order term). Under the stated ideal-cipher assumption, a union bound over the <= 2^128 - 1 wrong keys gives P[some wrong key matches all five pairs] <= (2^128 - 1) * 2^-640 < 2^-512, so K is the unique retained key. This is the exhaustive-enumeration reference; bits_lost = 0 and it claims no improvement over brute force.",
+      "statement": "The 128-bit key 5754ba2b26a2edf86492bb50fd0421cb reproduces all five public pairs of the protected 7-round AES-128 target (verified by keyrec: E_K(p_i) = c_i for i = 1..5). The objective counts candidate keys enumerated. The attack is the deterministic full sweep that enumerates each of the 2^128 candidate 128-bit keys exactly once, so the number of candidate keys enumerated is exactly W = 2^128 and work_log2 = log2(2^128) = 128 as an exact integer equality. No uniqueness or probabilistic claim about other keys is made. This is the exhaustive-enumeration reference; bits_lost = 0 and it claims no improvement over brute force.",
       "score": {
         "numerator": "128",
         "denominator": "1"
